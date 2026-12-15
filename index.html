@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>External hard drive not showing up or asking to format: what to do first</title>
+<meta name="description" content="Checklist for an external hard drive that is not detected, shows RAW, or asks to be formatted: stop writing, check cable and port, avoid chkdsk /f, recover first, repair later.">
+<style>body{font:17px/1.6 Georgia,serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#1b1b1b}h1{font-size:1.7rem}h2{margin-top:2rem;font-size:1.25rem}li{margin:.4rem 0}code,pre{background:#f0f0f0;padding:.1rem .3rem}pre{padding:.6rem;overflow:auto}a{color:#0b5cad}footer{margin-top:3rem;font-size:.85rem;color:#555}</style></head>
+<body>
+<h1>External hard drive not recognised: what to do first</h1>
+<p>Windows says <em>You need to format the disk</em>, the drive shows as RAW, or it does not appear at all. The order of your next five actions decides how much you get back.</p>
+
+<h2>Step 0: stop writing to the drive</h2>
+<ul>
+<li>Do not accept the format prompt.</li>
+<li>Do not run <code>chkdsk /f</code> yet. It can permanently delete files it considers orphaned.</li>
+<li>Do not install recovery software on the drive you want to recover.</li>
+<li>If it is your system drive, shut the PC down and recover from another machine.</li>
+</ul>
+<p>Even a small Windows thumbnail cache update can overwrite the sectors where a lost file still lives.</p>
+
+<h2>Hardware checks (2 minutes)</h2>
+<ol>
+<li>Try another cable, then another USB port directly on the PC (no hub).</li>
+<li>Try another computer.</li>
+<li>Check Disk Management: if the disk is listed with a size, the hardware answers and software recovery is the right path.</li>
+<li>Clicking, grinding or a drive that spins up and down repeatedly is a physical failure. Stop powering it and go to a lab.</li>
+</ol>
+
+<h2>If chkdsk is needed, read-only first</h2>
+<pre>chkdsk X:</pre>
+<p>Without <code>/f</code> it only reports. Recover your files first, then repair the filesystem.</p>
+
+<h2>Recover, then repair</h2>
+<p>Run a recovery scan from another drive and save recovered files to a different disk. The full walkthrough covers the four failure types, how to read what Windows shows, and a comparison of when software works and when it does not: <a href="https://www.save-my-disk.com/en/blog/external-hard-drive-recovery">external hard drive recovery, step by step</a>.</p>
+<p>Several drives in an array instead? See <a href="https://www.save-my-disk.com/en/blog/raid-data-recovery">RAID data recovery</a>.</p>
+
+<footer>Procedure follows the guide above. Keep a second copy of anything important.</footer>
+</body></html>
